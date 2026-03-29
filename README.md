@@ -35,7 +35,7 @@ export DOCKER_HOST=unix:///run/user/$(id -u)/podman/podman.sock
 Clone this repository and start the container in the background:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/pangolin-client-docker.git
+git clone https://github.com/irvm/pangolin-client-docker.git
 cd pangolin-client-docker
 
 # For Docker:
