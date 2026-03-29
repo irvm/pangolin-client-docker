@@ -1,0 +1,15 @@
+services:
+  pangolin:
+    build: .
+    container_name: pangolin-client
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    volumes:
+      # Persistent storage for machine identity and authentication
+      - ./pangolin-etc:/etc/pangolin
+      - ./pangolin-config:/root/.config/pangolin
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
